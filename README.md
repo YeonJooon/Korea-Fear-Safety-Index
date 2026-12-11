@@ -384,3 +384,16 @@ Notebook에 지정된 Windows 프로젝트 경로와 한글 폰트 경로는 실
 - 머신러닝을 이용한 변수 선정 및 예측 가능성 탐색 (충분한 관측치 확보 및 시계열 검증 전제)
 - 전국 단일 지수와 세 하위 지수를 함께 제공하는 대시보드 고도화
 - 지역별 데이터 확보 후 지역화(Localization) 검토
+
+## Streamlit 대시보드
+
+분석 연도를 선택하면 반원형 게이지에서 종합 FSI와 Reality, Media, Public Sentiment 지수를 각각 확인할 수 있습니다. 아래에서 연도별 추이와 인식 격차를 살펴보고, 가중치를 조정해 공식 지수와 시뮬레이션 결과를 비교할 수 있습니다.
+
+저장소 루트에서 다음 명령을 실행한 뒤 브라우저에서 http://localhost:8501 을 엽니다.
+
+```bash
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+```
+
+![2023년 대시보드 화면. 종합 FSI는 29.91이며 Fear 구간이 강조됩니다.](figures/dashboard-2023.png)
