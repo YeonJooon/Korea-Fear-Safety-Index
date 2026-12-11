@@ -1,0 +1,32 @@
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment / Credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+config_local.py
+
+# Database dumps
+*.sql.gz
+*.dump
+
+# Raw data
+/data/raw/
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/

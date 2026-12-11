@@ -1,0 +1,50 @@
+{
+    "project": "Korea Fear & Safety Index",
+    "version": "0.1",
+    "frequency": "annual",
+    "start_year": 2018,
+    "end_year": 2025,
+    "baseline_start": 2019,
+    "baseline_end": 2024,
+    "normalization": {
+        "method": "zscore",
+        "standard_deviation_ddof": 0,
+        "center": 50,
+        "scale": 25,
+        "minimum_score": 0,
+        "maximum_score": 100
+    },
+    "index_weights": {
+        "reality_index": 0.3333333333333333,
+        "media_index": 0.3333333333333333,
+        "public_sentiment_index": 0.3333333333333333
+    },
+    "media_weights": {
+        "murder": 0.2,
+        "robbery": 0.2,
+        "sexual_crime": 0.2,
+        "theft": 0.2,
+        "violence": 0.2
+    },
+    "public_weights": {
+        "murder": 0.1,
+        "robbery": 0.1,
+        "sexual_crime": 0.1,
+        "theft": 0.1,
+        "violence": 0.1,
+        "public_safety": 0.125,
+        "random_crime": 0.125,
+        "self_defense": 0.125,
+        "personal_protection": 0.125
+    },
+    "excluded_variables": [
+        "crime_fear"
+    ],
+    "missing_value_policy": "no_imputation",
+    "rounding_decimals": 2,
+    "reality_source": "data/processed/reality_index.csv",
+    "normalization_sensitivity_scope": [
+        "media_index",
+        "public_sentiment_index"
+    ]
+}

@@ -2,3 +2,6 @@ pandas
 numpy
 PyMySQL
 jupyter
+matplotlib
+seaborn
+openpyxl
