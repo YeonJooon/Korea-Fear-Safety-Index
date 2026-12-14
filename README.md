@@ -1,4 +1,9 @@
 # 대한민국 치안 인식 지수 | Korea Fear & Safety Index (FSI)
+## Live Dashboard
+
+**[대한민국 치안 인식 지수 대시보드 바로가기](https://korea-fsi.streamlit.app/)**
+
+별도의 설치 및 로그인 없이 이용할 수 있습니다.
 
 **FSI v0.1 · Mini Projects 01–02 | Python · SQL · EDA · Composite Index**
 
